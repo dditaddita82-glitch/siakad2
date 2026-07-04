@@ -1,0 +1,59 @@
+# ==========================================
+# Root GitIgnore for SIAKAD Project
+# ==========================================
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+*.class
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ==========================================
+# 1. SIAKAD Mobile (Flutter)
+# ==========================================
+siakad_mobile/lib/firebase_options.dart
+siakad_mobile/android/app/google-services.json
+siakad_mobile/ios/Runner/GoogleService-Info.plist
+siakad_mobile/.dart_tool/
+siakad_mobile/.flutter-plugins-dependencies
+siakad_mobile/.pub-cache/
+siakad_mobile/.pub/
+siakad_mobile/build/
+siakad_mobile/coverage/
+siakad_mobile/android/app/debug/
+siakad_mobile/android/app/profile/
+siakad_mobile/android/app/release/
+siakad_mobile/migrate_working_dir/
+
+# ==========================================
+# 2. SIAKAD Backend (NestJS)
+# ==========================================
+siakad_backend/dist/
+siakad_backend/node_modules/
+siakad_backend/build/
+siakad_backend/.env
+siakad_backend/.env.*
+siakad_backend/.temp/
+siakad_backend/.tmp/
+siakad_backend/pids/
+siakad_backend/*.pid
+siakad_backend/*.seed
+siakad_backend/*.pid.lock
+siakad_backend/report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ==========================================
+# 3. SIAKAD Admin Panel (Vite/React)
+# ==========================================
+siakad_admin_panel/node_modules/
+siakad_admin_panel/dist/
+siakad_admin_panel/dist-ssr/
+siakad_admin_panel/*.local
